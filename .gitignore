@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.eggs/
+
+# Virtual env & dist
+venv/
+.env
+.env.*
+dist/
+build/
+*.egg-info/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local / sensitive
+config.json
+proxy.txt
+
+# Cache / test output
+.pytest_cache/
+test_output.txt
